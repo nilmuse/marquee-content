@@ -1,9 +1,9 @@
 {
   "name": "marquee-content",
-  "version": "7.0.0",
-  "description": "A lightweight Web Component for seamless decorative text and image marquees",
+  "version": "7.0.1",
+  "description": "Web Component for seamless text, image, and logo marquees with scroll-responsive animation.",
   "type": "module",
-  "author": "Maxim <m@nilmuse.com>",
+  "author": "Max Gordeev <m@nilmuse.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -64,17 +64,15 @@
     "access": "public"
   },
   "keywords": [
-    "typescript",
-    "web component",
-    "web-component",
-    "custom elements",
-    "custom-elements",
     "marquee",
     "ticker",
-    "shadow dom",
-    "shadow-dom",
-    "ui",
-    "component"
+    "scrolling-text",
+    "logo-marquee",
+    "infinite-marquee",
+    "web-component",
+    "custom-elements",
+    "css-animation",
+    "scroll-animation"
   ],
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.3",
