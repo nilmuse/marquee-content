@@ -1,9 +1,9 @@
 {
   "name": "marquee-content",
-  "version": "7.0.1",
+  "version": "7.0.2",
   "description": "Web Component for seamless text, image, and logo marquees with scroll-responsive animation.",
   "type": "module",
-  "author": "Max Gordeev <m@nilmuse.com>",
+  "author": "Max Efremov <m@nilmuse.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
